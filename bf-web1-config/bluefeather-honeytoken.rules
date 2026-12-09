@@ -1,0 +1,3 @@
+## /etc/audit/rules.d/bluefeather-honeytoken.rules on bf-web1
+## Logs every read inside the honeytoken folder by a real logged-in user (auid 1000 and up)
+-a always,exit -F arch=b64 -F dir=/srv/bluefeather -F perm=r -F auid>=1000 -F auid!=4294967295 -k bf_honeytoken

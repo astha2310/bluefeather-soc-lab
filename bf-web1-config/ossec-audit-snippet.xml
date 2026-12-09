@@ -1,0 +1,8 @@
+<!-- Added to /var/ossec/etc/ossec.conf on bf-web1 -->
+<!-- Sends auditd events (including honeytoken reads) to the Wazuh manager -->
+<ossec_config>
+  <localfile>
+    <log_format>audit</log_format>
+    <location>/var/log/audit/audit.log</location>
+  </localfile>
+</ossec_config>

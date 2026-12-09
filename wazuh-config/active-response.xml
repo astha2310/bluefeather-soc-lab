@@ -1,0 +1,10 @@
+<!-- Added to /var/ossec/etc/ossec.conf on bf-soc1 -->
+<!-- Blocks the attacking IP at the firewall of the agent that saw the attack, for 300 seconds -->
+<ossec_config>
+  <active-response>
+    <command>firewall-drop</command>
+    <location>local</location>
+    <rules_id>5712,5763,5551</rules_id>
+    <timeout>300</timeout>
+  </active-response>
+</ossec_config>

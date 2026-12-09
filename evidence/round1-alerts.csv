@@ -1,0 +1,373 @@
+timestamp,agent.name,rule.description,rule.level,rule.id
+"Dec 9, 2026 @ 14:40:53.504",bf-web1,PAM: Login session closed.,3,5502
+"Dec 9, 2026 @ 14:40:53.444",bf-web1,PAM: Login session opened.,3,5501
+"Dec 9, 2026 @ 14:40:53.431",bf-web1,PAM: Login session opened.,3,5501
+"Dec 9, 2026 @ 14:40:53.428",bf-web1,sshd: authentication success.,3,5715
+"Dec 9, 2026 @ 14:40:53.421",bf-web1,HONEYTOKEN TRIGGERED: secret file /srv/bluefeather/finance/payroll_2026.csv was read using /usr/lib/openssh/sftp-server,12,100100
+"Dec 9, 2026 @ 14:40:53.419",bf-web1,Audit: Watch - Read access: /srv/bluefeather/finance.,3,80785
+"Dec 9, 2026 @ 14:40:53.417",bf-web1,HONEYTOKEN TRIGGERED: secret file /srv/bluefeather/it/passwords_backup.txt was read using /usr/lib/openssh/sftp-server,12,100100
+"Dec 9, 2026 @ 14:40:53.415",bf-web1,HONEYTOKEN TRIGGERED: secret file /srv/bluefeather/it/aws_credentials.txt was read using /usr/lib/openssh/sftp-server,12,100100
+"Dec 9, 2026 @ 14:40:53.412",bf-web1,Audit: Watch - Read access: /srv/bluefeather/it.,3,80785
+"Dec 9, 2026 @ 14:40:53.410",bf-web1,Audit: Watch - Read access: /srv/bluefeather.,3,80785
+"Dec 9, 2026 @ 14:40:39.484",bf-web1,PAM: Login session closed.,3,5502
+"Dec 9, 2026 @ 14:40:39.424",bf-web1,PAM: Login session opened.,3,5501
+"Dec 9, 2026 @ 14:40:39.410",bf-web1,PAM: Login session opened.,3,5501
+"Dec 9, 2026 @ 14:40:39.408",bf-web1,sshd: authentication success.,3,5715
+"Dec 9, 2026 @ 14:40:33.394",bf-web1,PAM: Login session closed.,3,5502
+"Dec 9, 2026 @ 14:40:21.444",bf-web1,PAM: Login session closed.,3,5502
+"Dec 9, 2026 @ 14:40:21.384",bf-web1,PAM: Login session opened.,3,5501
+"Dec 9, 2026 @ 14:40:21.370",bf-web1,PAM: Login session opened.,3,5501
+"Dec 9, 2026 @ 14:40:21.368",bf-web1,Multiple authentication failures followed by a success.,12,40112
+"Dec 9, 2026 @ 14:40:21.181",bf-web1,File added to the system.,5,554
+"Dec 9, 2026 @ 14:39:51.332",bf-web1,PAM: Login session closed.,3,5502
+"Dec 9, 2026 @ 14:39:39.317",bf-web1,Crontab entry changed.,5,2832
+"Dec 9, 2026 @ 14:39:38.871",bf-web1,File added to the system.,5,554
+"Dec 9, 2026 @ 14:39:25.299",bf-web1,HONEYTOKEN TRIGGERED: secret file /srv/bluefeather/it/aws_credentials.txt was read using /usr/bin/cat,12,100100
+"Dec 9, 2026 @ 14:39:19.293",bf-web1,HONEYTOKEN TRIGGERED: secret file /srv/bluefeather/it/passwords_backup.txt was read using /usr/bin/cat,12,100100
+"Dec 9, 2026 @ 14:39:15.372",bf-web1,HONEYTOKEN TRIGGERED: secret file /srv/bluefeather/it/passwords_backup.txt was read using /usr/bin/ls,12,100100
+"Dec 9, 2026 @ 14:39:15.330",bf-web1,HONEYTOKEN TRIGGERED: secret file /srv/bluefeather/it/passwords_backup.txt was read using /usr/bin/ls,12,100100
+"Dec 9, 2026 @ 14:39:15.330",bf-web1,Audit: Watch - Read access: /srv/bluefeather/it/..,3,80785
+"Dec 9, 2026 @ 14:39:15.330",bf-web1,Audit: Watch - Read access: /srv/bluefeather/it/..,3,80785
+"Dec 9, 2026 @ 14:39:15.324",bf-web1,Audit: Watch - Read access: /srv/bluefeather/it/...,3,80785
+"Dec 9, 2026 @ 14:39:15.323",bf-web1,HONEYTOKEN TRIGGERED: secret file /srv/bluefeather/it/aws_credentials.txt was read using /usr/bin/ls,12,100100
+"Dec 9, 2026 @ 14:39:15.323",bf-web1,Audit: Watch - Read access: /srv/bluefeather/it/...,3,80785
+"Dec 9, 2026 @ 14:39:15.316",bf-web1,Audit: Watch - Read access: /srv/bluefeather/it.,3,80785
+"Dec 9, 2026 @ 14:39:15.316",bf-web1,Audit: Watch - Read access: /srv/bluefeather/finance/..,3,80785
+"Dec 9, 2026 @ 14:39:15.316",bf-web1,HONEYTOKEN TRIGGERED: secret file /srv/bluefeather/it/aws_credentials.txt was read using /usr/bin/ls,12,100100
+"Dec 9, 2026 @ 14:39:15.309",bf-web1,Audit: Watch - Read access: /srv/bluefeather/finance/...,3,80785
+"Dec 9, 2026 @ 14:39:15.309",bf-web1,Audit: Watch - Read access: /srv/bluefeather/finance/...,3,80785
+"Dec 9, 2026 @ 14:39:15.309",bf-web1,Audit: Watch - Read access: /srv/bluefeather/finance/..,3,80785
+"Dec 9, 2026 @ 14:39:15.302",bf-web1,HONEYTOKEN TRIGGERED: secret file /srv/bluefeather/finance/payroll_2026.csv was read using /usr/bin/ls,12,100100
+"Dec 9, 2026 @ 14:39:15.301",bf-web1,Audit: Watch - Read access: /srv/bluefeather/finance.,3,80785
+"Dec 9, 2026 @ 14:39:15.301",bf-web1,HONEYTOKEN TRIGGERED: secret file /srv/bluefeather/finance/payroll_2026.csv was read using /usr/bin/ls,12,100100
+"Dec 9, 2026 @ 14:39:15.295",bf-web1,Audit: Watch - Read access: /srv/bluefeather/finance.,3,80785
+"Dec 9, 2026 @ 14:39:15.295",bf-web1,Audit: Watch - Read access: /srv/bluefeather/it.,3,80785
+"Dec 9, 2026 @ 14:39:15.295",bf-web1,Audit: Watch - Read access: /srv/bluefeather/finance.,3,80785
+"Dec 9, 2026 @ 14:39:15.290",bf-web1,Audit: Watch - Read access: /srv/bluefeather/it.,3,80785
+"Dec 9, 2026 @ 14:38:49.297",bf-web1,Command not allowed.,5,5406
+"Dec 9, 2026 @ 14:38:19.231",bf-web1,PAM: Login session opened.,3,5501
+"Dec 9, 2026 @ 14:38:19.217",bf-web1,PAM: Login session opened.,3,5501
+"Dec 9, 2026 @ 14:38:19.217",bf-web1,Multiple authentication failures followed by a success.,12,40112
+"Dec 9, 2026 @ 14:36:43.113",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:43.108",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:41.251",bf-web1,PAM: Login session closed.,3,5502
+"Dec 9, 2026 @ 14:36:41.196",bf-web1,PAM: Login session opened.,3,5501
+"Dec 9, 2026 @ 14:36:41.183",bf-web1,PAM: Login session opened.,3,5501
+"Dec 9, 2026 @ 14:36:41.180",bf-web1,Multiple authentication failures followed by a success.,12,40112
+"Dec 9, 2026 @ 14:36:41.178",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:41.174",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:41.171",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:41.166",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:41.163",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:41.159",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:41.154",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:39.128",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:39.126",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:39.124",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:39.119",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:39.117",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:39.112",bf-web1,sshd: authentication failed.,5,5760
+"Dec 9, 2026 @ 14:36:37.152",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:37.149",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:37.144",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:37.137",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:37.133",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:37.130",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:37.125",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:37.123",bf-web1,sshd: authentication failed.,5,5760
+"Dec 9, 2026 @ 14:36:37.120",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:35.142",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:35.138",bf-web1,PAM: Multiple failed logins in a small period of time.,10,5551
+"Dec 9, 2026 @ 14:36:35.134",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:35.131",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:35.127",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:35.125",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:35.122",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:35.118",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:35.115",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:33.153",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:33.150",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:33.145",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:33.143",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:33.141",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:33.136",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:33.113",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:33.105",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:33.101",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:33.099",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:33.096",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:31.154",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:31.149",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:31.142",bf-web1,sshd: authentication failed.,5,5760
+"Dec 9, 2026 @ 14:36:31.139",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:31.137",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:31.133",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:31.130",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:31.125",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:31.121",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:29.177",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:29.175",bf-web1,PAM: Multiple failed logins in a small period of time.,10,5551
+"Dec 9, 2026 @ 14:36:29.173",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:29.169",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:29.164",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:29.161",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:29.157",bf-web1,sshd: authentication failed.,5,5760
+"Dec 9, 2026 @ 14:36:29.154",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:29.152",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:29.149",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:29.145",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:29.142",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:29.137",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:29.135",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:29.131",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:29.126",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:29.123",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:29.119",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:29.116",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:29.111",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:25.146",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:25.146",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:25.146",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:25.146",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:25.146",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:25.101",bf-web1,sshd: authentication failed.,5,5760
+"Dec 9, 2026 @ 14:36:23.129",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:23.126",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:23.124",bf-web1,PAM: Multiple failed logins in a small period of time.,10,5551
+"Dec 9, 2026 @ 14:36:23.117",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:23.115",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:23.112",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:23.104",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:21.133",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:21.130",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:21.126",bf-web1,sshd: authentication failed.,5,5760
+"Dec 9, 2026 @ 14:36:21.123",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:21.119",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:21.116",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:21.112",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:21.109",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:21.104",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:19.130",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:19.125",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:19.123",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:19.118",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:19.116",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:19.114",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:19.109",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:19.107",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:19.103",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:19.100",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:17.155",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:17.151",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:17.143",bf-web1,sshd: authentication failed.,5,5760
+"Dec 9, 2026 @ 14:36:17.141",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:17.137",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:17.135",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:17.130",bf-web1,PAM: Multiple failed logins in a small period of time.,10,5551
+"Dec 9, 2026 @ 14:36:17.125",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:17.119",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:17.083",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:17.081",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:15.103",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:15.101",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:15.098",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:15.093",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:15.091",bf-web1,sshd: brute force trying to get access to the system. Authentication failed.,10,5763
+"Dec 9, 2026 @ 14:36:15.089",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:13.135",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:13.130",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:13.127",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:13.122",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:13.118",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:13.115",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:13.111",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:13.108",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:13.103",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:13.098",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:13.096",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:13.091",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:13.089",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:11.103",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:11.100",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:11.097",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:11.092",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:11.086",bf-web1,sshd: authentication failed.,5,5760
+"Dec 9, 2026 @ 14:36:09.139",bf-web1,PAM: Multiple failed logins in a small period of time.,10,5551
+"Dec 9, 2026 @ 14:36:09.135",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:09.132",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:09.127",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:09.123",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:09.116",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:09.111",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:09.109",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:09.106",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:09.101",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:09.099",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:09.097",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:07.108",bf-web1,sshd: authentication failed.,5,5760
+"Dec 9, 2026 @ 14:36:07.106",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:07.104",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:07.099",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:07.097",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:07.092",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:07.088",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:07.085",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:05.096",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:05.096",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:05.096",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:05.096",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:05.096",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:05.096",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:05.075",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:03.108",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:03.105",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:03.103",bf-web1,PAM: Multiple failed logins in a small period of time.,10,5551
+"Dec 9, 2026 @ 14:36:03.098",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:03.091",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:03.086",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:03.084",bf-web1,sshd: authentication failed.,5,5760
+"Dec 9, 2026 @ 14:36:03.082",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:01.117",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:01.112",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:01.110",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:01.105",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:01.101",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:01.099",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:01.092",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:01.089",bf-web1,sshd: authentication failed.,5,5760
+"Dec 9, 2026 @ 14:36:01.087",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:36:01.085",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:36:01.080",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:59.098",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:35:59.092",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:59.090",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:59.085",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:35:59.081",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:59.078",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:59.074",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:35:59.071",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:57.095",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:57.092",bf-web1,PAM: Multiple failed logins in a small period of time.,10,5551
+"Dec 9, 2026 @ 14:35:57.088",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:57.086",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:57.081",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:57.078",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:57.076",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:57.074",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:35:57.069",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:55.114",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:55.109",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:35:55.104",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:55.098",bf-web1,sshd: authentication failed.,5,5760
+"Dec 9, 2026 @ 14:35:55.096",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:55.093",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:35:55.088",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:55.088",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:55.081",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:35:55.077",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:53.085",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:53.083",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:35:53.080",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:53.076",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:35:53.072",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:53.069",bf-web1,sshd: authentication failed.,5,5760
+"Dec 9, 2026 @ 14:35:53.067",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:53.062",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:51.078",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:51.076",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:35:51.071",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:51.069",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:51.064",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:51.062",bf-web1,PAM: Multiple failed logins in a small period of time.,10,5551
+"Dec 9, 2026 @ 14:35:49.113",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:35:49.108",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:49.106",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:49.101",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:35:49.097",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:49.095",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:49.090",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:35:49.085",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:49.083",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:49.078",bf-web1,sshd: brute force trying to get access to the system. Non existent user.,10,5712
+"Dec 9, 2026 @ 14:35:49.076",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:49.047",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:49.044",bf-web1,sshd: authentication failed.,5,5760
+"Dec 9, 2026 @ 14:35:47.042",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:35:45.089",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:35:45.075",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:35:45.075",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:45.075",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:45.075",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:45.074",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:35:45.074",bf-web1,PAM: User login failed.,5,5503
+"Dec 9, 2026 @ 14:35:45.054",bf-web1,sshd: Attempt to login using a non-existent user,5,5710
+"Dec 9, 2026 @ 14:34:53.047",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:53.045",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:53.042",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:53.040",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:53.038",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:53.035",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:53.033",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:53.028",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:53.021",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:53.018",bf-web1,Multiple web server 400 error codes from same source ip.,10,31151
+"Dec 9, 2026 @ 14:34:53.016",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:53.013",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:53.011",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:53.009",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:53.006",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:53.004",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:53.001",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:52.999",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:52.992",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:52.989",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:52.987",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:52.985",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:34:52.983",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:29:28.618",bf-web1,PAM: Login session closed.,3,5502
+"Dec 9, 2026 @ 14:29:28.616",bf-web1,PAM: Login session opened.,3,5501
+"Dec 9, 2026 @ 14:29:28.614",bf-web1,Successful sudo to ROOT executed.,3,5402
+"Dec 9, 2026 @ 14:29:28.164",bf-web1,File deleted.,7,553
+"Dec 9, 2026 @ 14:28:46.552",bf-web1,PAM: Login session closed.,3,5502
+"Dec 9, 2026 @ 14:28:46.549",bf-web1,PAM: Login session opened.,3,5501
+"Dec 9, 2026 @ 14:28:46.547",bf-web1,Successful sudo to ROOT executed.,3,5402
+"Dec 9, 2026 @ 14:28:46.009",bf-web1,File added to the system.,5,554
+"Dec 9, 2026 @ 14:26:08.339",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:26:06.335",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:25:58.331",bf-web1,Web server 400 error code.,5,31101
+"Dec 9, 2026 @ 14:25:16.311",bf-web1,PAM: Login session opened.,3,5501
+"Dec 9, 2026 @ 14:25:16.310",bf-web1,Successful sudo to ROOT executed.,3,5402
+"Dec 9, 2026 @ 14:25:16.310",bf-web1,PAM: Login session closed.,3,5502
+"Dec 9, 2026 @ 14:25:10.299",bf-web1,PAM: Login session closed.,3,5502
+"Dec 9, 2026 @ 14:25:08.278",bf-web1,Auditd: SELinux permission check.,3,80730
+"Dec 9, 2026 @ 14:25:04.232",bf-web1,Wazuh agent started.,3,503
+"Dec 9, 2026 @ 14:25:03.148",bf-web1,Wazuh agent stopped.,3,506
+"Dec 9, 2026 @ 14:23:19.260",bf-web1,SCA summary: CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Score less than 50% (47),7,19004
+"Dec 9, 2026 @ 14:23:10.889",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd PermitUserEnvironment is disabled.: Status changed from failed to passed,3,19010
+"Dec 9, 2026 @ 14:23:10.889",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd UsePAM is enabled.: Status changed from failed to passed,3,19010
+"Dec 9, 2026 @ 14:23:10.866",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd PermitEmptyPasswords is disabled.: Status changed from failed to passed,3,19010
+"Dec 9, 2026 @ 14:23:10.843",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd MaxSessions is configured.: Status changed from failed to passed,3,19010
+"Dec 9, 2026 @ 14:23:10.819",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd MACs are configured.: Status changed from passed to failed,9,19011
+"Dec 9, 2026 @ 14:23:10.795",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd LogLevel is configured.: Status changed from failed to passed,3,19010
+"Dec 9, 2026 @ 14:23:10.761",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd IgnoreRhosts is enabled.: Status changed from failed to passed,3,19010
+"Dec 9, 2026 @ 14:23:10.761",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd HostbasedAuthentication is disabled.: Status changed from failed to passed,3,19010
+"Dec 9, 2026 @ 14:23:10.736",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd GSSAPIAuthentication is disabled.: Status changed from failed to passed,3,19010
+"Dec 9, 2026 @ 14:23:05.428",bf-web1,Auditd: SELinux permission check.,3,80730
+"Dec 9, 2026 @ 14:22:35.184",bf-web1,Successful sudo to ROOT executed.,3,5402
+"Dec 9, 2026 @ 14:22:35.184",bf-web1,PAM: Login session closed.,3,5502
+"Dec 9, 2026 @ 14:22:35.184",bf-web1,PAM: Login session opened.,3,5501
+"Dec 9, 2026 @ 14:22:15.167",bf-web1,PAM: Login session opened.,3,5501
+"Dec 9, 2026 @ 14:22:15.152",bf-web1,PAM: Login session opened.,3,5501
+"Dec 9, 2026 @ 14:22:15.150",bf-web1,sshd: authentication success.,3,5715
+"Dec 9, 2026 @ 14:15:57.592",bf-web1,SCA summary: CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Score less than 50% (44),7,19004
+"Dec 9, 2026 @ 14:15:50.201",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure audit configuration files mode is configured.: Status changed from passed to failed,9,19011
+"Dec 9, 2026 @ 14:15:49.177",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd UsePAM is enabled.: Status changed from passed to failed,9,19011
+"Dec 9, 2026 @ 14:15:49.154",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd PermitUserEnvironment is disabled.: Status changed from passed to failed,9,19011
+"Dec 9, 2026 @ 14:15:49.132",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd PermitEmptyPasswords is disabled.: Status changed from passed to failed,9,19011
+"Dec 9, 2026 @ 14:15:49.106",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd MaxSessions is configured.: Status changed from passed to failed,9,19011
+"Dec 9, 2026 @ 14:15:49.096",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd MACs are configured.: Status changed from failed to passed,3,19010
+"Dec 9, 2026 @ 14:15:49.076",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd LogLevel is configured.: Status changed from passed to failed,9,19011
+"Dec 9, 2026 @ 14:15:49.052",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd IgnoreRhosts is enabled.: Status changed from passed to failed,9,19011
+"Dec 9, 2026 @ 14:15:49.029",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd HostbasedAuthentication is disabled.: Status changed from passed to failed,9,19011
+"Dec 9, 2026 @ 14:15:49.028",bf-web1,CIS Ubuntu Linux 24.04 LTS Benchmark v1.0.0.: Ensure sshd GSSAPIAuthentication is disabled.: Status changed from passed to failed,9,19011
+"Dec 9, 2026 @ 14:15:38.571",bf-web1,Wazuh agent started.,3,503
